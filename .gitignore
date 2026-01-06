@@ -5,3 +5,5 @@ app.py
 
 extracted_images/
 extracted_pages/
+
+cache/
